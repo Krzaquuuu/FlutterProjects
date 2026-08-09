@@ -1,3 +1,4 @@
+import 'package:alarmng_app/views/widgets/alarm_card_widget.dart';
 import 'package:flutter/material.dart';
 
 class HomePage extends StatelessWidget {
@@ -5,6 +6,6 @@ class HomePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Center(child: Text('You have 0 alarms.'));
+    return Center(child: AlarmCardWidget());
   }
 }
